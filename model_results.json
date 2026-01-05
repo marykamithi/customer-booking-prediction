@@ -1,0 +1,35 @@
+{
+  "model": "Random Forest Classifier",
+  "test_accuracy": 0.8514,
+  "test_precision": 0.65625,
+  "test_recall": 0.014037433155080214,
+  "test_f1": 0.0274869109947644,
+  "roc_auc": 0.7670904553880905,
+  "cv_accuracy_mean": 0.8504250000000001,
+  "cv_accuracy_std": 0.00048476798574164824,
+  "dataset_size": 50000,
+  "num_features": 19,
+  "booking_rate": 0.14956,
+  "top_5_features": [
+    {
+      "feature": "booking_origin",
+      "importance": 0.2714847305557379
+    },
+    {
+      "feature": "route",
+      "importance": 0.12415407127240417
+    },
+    {
+      "feature": "length_of_stay",
+      "importance": 0.0934281740783531
+    },
+    {
+      "feature": "lead_duration_ratio",
+      "importance": 0.06499074356920675
+    },
+    {
+      "feature": "flight_duration",
+      "importance": 0.06485604771737352
+    }
+  ]
+}

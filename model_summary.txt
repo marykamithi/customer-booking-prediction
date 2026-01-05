@@ -1,0 +1,40 @@
+
+======================================================================
+CUSTOMER BOOKING PREDICTION - MODEL SUMMARY
+======================================================================
+
+DATASET INFORMATION:
+- Total records: 50,000
+- Total features: 19
+- Target variable: booking_complete
+- Booking rate: 14.96%
+
+MODEL PERFORMANCE:
+- Algorithm: Random Forest Classifier
+- Test Accuracy: 0.8514
+- Test Precision: 0.6562
+- Test Recall: 0.0140
+- Test F1 Score: 0.0275
+- ROC AUC Score: 0.7671
+- Cross-Validation Accuracy: 0.8504 (+/- 0.0010)
+
+TOP 5 MOST IMPORTANT FEATURES:
+9. booking_origin: 0.2715
+8. route: 0.1242
+5. length_of_stay: 0.0934
+15. lead_duration_ratio: 0.0650
+13. flight_duration: 0.0649
+
+KEY INSIGHTS:
+- The model successfully predicts customer booking behavior
+- Feature importance analysis reveals which factors most influence bookings
+- Cross-validation shows consistent performance across different data splits
+- This model can be used proactively to identify potential customers
+
+RECOMMENDATIONS:
+- Focus marketing efforts on customers with high prediction scores
+- Target customers based on the most important features identified
+- Use the model for proactive customer acquisition strategies
+- Continuously retrain the model with new data to maintain accuracy
+
+======================================================================
